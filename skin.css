@@ -198,10 +198,10 @@ body {
   margin-top: 250px;
 }
 #frase {
-  font-size: 2em;       /* aumenta o tamanho da letra */
+  font-size: 2em;       
   color: #e63946;       
   font-weight: bold;    
-  font-family: "Georgia", serif; /* muda a fonte */
+  font-family: "Georgia", serif; 
 }
 /* ==========================
    GRUPO DE APOIO
@@ -218,7 +218,7 @@ body {
 
   /* controle de posição vertical */
   position: relative;
-  top: 40px; /* quanto maior o número, mais pra baixo */
+  top: 40px; 
   left: 150px;
 }
 .retangulo a{
@@ -476,7 +476,7 @@ AUDIO DESAFIO 02
     border-radius: 50%;
     object-fit: cover;
     display: block; 
-    margin: 0 auto 15px auto; /* Centraliza a imagem e adiciona um espaço embaixo dela */
+    margin: 0 auto 15px auto; /* Centraliza a imagem  */
 }
 
 .local a {
@@ -775,7 +775,7 @@ AUDIO DESAFIO 02
     flex: 0 0 100px; /* Largura menor específica para o campo de idade */
 }
 
-/* Estilizando as tags apenas se estiverem DENTRO do formulário de voluntário */
+/* Estilização dos textos dos campos do formulário de voluntários */
 .form-voluntario label {
     font-size: 14px;
     font-weight: 600;
@@ -868,7 +868,7 @@ AUDIO DESAFIO 02
     border-radius: 6px;
     cursor: pointer;
     transition: background-color 0.3s ease;
-    white-space: nowrap; /* Impede o texto do botão de quebrar em duas linhas */
+    white-space: nowrap; 
 }
 
 .form-voluntario .btn-voluntario-excluir:hover {
